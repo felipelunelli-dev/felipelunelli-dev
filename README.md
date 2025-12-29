@@ -1,16 +1,23 @@
-## Hi there 👋
+# 👋 Hi! I'm Felipe Lunelli
 
-<!--
-**felipelunelli-dev/felipelunelli-dev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+💻 I am a full-stack developer and I am currently learning and creating projects in HTML and CSS and increasing my knowledge in JavaScript and React.  
+🌱 Passionate about technology, continuous learning, and solving problems  
+🌍 Based in Brazil 
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 About Me
+
+I'm a developer focused on building **clean, efficient, and scalable solutions**.  
+I enjoy working with modern web technologies and constantly improving my skills.
+
+💬 Always open to discussions about technology, career growth, and collaboration opportunities.
+
+## 🛠️ Technologies & Tools
+
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white)
+![React](https://img.shields.io/badge/React-61DAFB?style=flat&logo=react&logoColor=black)
+
+
