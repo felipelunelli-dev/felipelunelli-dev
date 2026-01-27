@@ -1,6 +1,6 @@
 # 👋 Hi! I'm Felipe Lunelli
 
-💻 I am a full-stack developer and I am currently learning and creating projects in HTML and CSS and increasing my knowledge in JavaScript and React.  
+💻 I am a Front-End developer and I am currently learning and creating projects in HTML and CSS and increasing my knowledge in JavaScript and React.  
 🌱 Passionate about technology, continuous learning, and solving problems  
 🌍 Based in Brazil 
 
